@@ -10,7 +10,9 @@ permalink: /publications/
 
     <ol class="publication-list">
 
-      <li><strong>P.K.Arunachala</strong>, S.Abrari Vajari, C.Linder. A multiscale mixed three-field finite element formulation coupled with phase field fracture for incompressible rubber-like materials. <em>International Journal for Numerical Methods in Engineering [In Revision]</em>.</li>
+     <li><strong>P.K.Arunachala</strong>, J. Stickel, A.Barik, T.R.F.Cavalcante, J.A.&Aacutevila. Coupled crystal plasticity phase field model for microstructure-resolved crack propagation in polycrystalline aluminum alloys under cyclic loading. <em>Acta Materialia [In Revision].</em>
+     
+      <li><strong>P.K.Arunachala</strong>, S.Abrari Vajari, C.Linder. <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/nme.70345" target="_blank">A multiscale mixed three-field finite element formulation coupled with phase field fracture for incompressible rubber-like materials. <em>International Journal for Numerical Methods in Engineering</em>, 2026:127(11), e70345.</li>
 
       <li>S.Abrari Vajari, M.Neuner, <strong>P.K.Arunachala</strong>, C.Linder. <a href="https://onlinelibrary.wiley.com/doi/10.1002/nme.70140" target="_blank">A micropolar phase field fracture model for elastoplastic solids applied to concrete failure</a>. <em>International Journal for Numerical Methods in Engineering</em>, 2025:126(19), e70140.</li>
 
