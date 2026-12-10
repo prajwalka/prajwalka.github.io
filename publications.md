@@ -10,7 +10,7 @@ permalink: /publications/
 
     <ol class="publication-list">
 
-     <li><strong>P.K.Arunachala</strong>, J. Stickel, A.Barik, T.R.F.Cavalcante, J.A.&Aacutevila. Coupled crystal plasticity phase field model for microstructure-resolved crack propagation in polycrystalline aluminum alloys under cyclic loading. <em>Acta Materialia [In Revision].</em>
+     <li><strong>P.K.Arunachala</strong>, J. Stickel, A.Barik, T.R.F.Cavalcante, J.A.&Aacutevila. Coupled crystal plasticity phase field model for microstructure-resolved crack propagation in polycrystalline aluminum alloys under cyclic loading. <em>Acta Materialia [In Revision].</em></li>
      
       <li><strong>P.K.Arunachala</strong>, S.Abrari Vajari, C.Linder. <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/nme.70345" target="_blank">A multiscale mixed three-field finite element formulation coupled with phase field fracture for incompressible rubber-like materials</a>. <em>International Journal for Numerical Methods in Engineering</em>, 2026:127(11), e70345.</li>
 
@@ -61,10 +61,18 @@ permalink: /publications/
     <h2> Invited Talks, Seminars, and Review Meetings </h2> 
 
     <ol class="publication-list">
-      
+         
+         <li>S.Ghosh, <strong>P.K.Arunachala</strong><sup class="joint-marker" aria-describedby="joint-note">†</sup>. Coupled phase field-crystal plasticity FEM framework for fatigue crack propagation in polycrystalline material. <em>Extraordinary Materials for Extreme Conditions (ONR) Annual Review</em>, Virtual, August 2026.</li>
+         
+         <li><strong>P.K.Arunachala</strong><sup class="joint-marker" aria-describedby="joint-note">†</sup>, I.Snyder, N.Strauss, L.P.Ferreira, A.Barik, S.Ghosh. Fatigue short crack growth with CPFEM and phase field modeling in additively manufactured Ti-6Al-4V and 718 Alloys. <em>Institute for Model-Based Qualification & Certification of Additive Manufacturing (NASA STRI) Annual Review</em>, Vanderbilt University, Nashville, August 2026.</li>
+
+        <li><strong>P.K.Arunachala</strong><sup class="joint-marker" aria-describedby="joint-note">†</sup>, C.Linder. A multiscale phase field formulation for capturing fracture behavior of rubber-like materials. <em>Phase Field Fracture Seminar at K.T.H. Institute of Technology</em>, Virtual, August 2026.</li>
+        
+        <li>S.Ghosh, <strong>P.K.Arunachala</strong><sup class="joint-marker" aria-describedby="joint-note">†</sup>, P.Tarafder, S.Dan, J.Stickel. Coupled phase field frameworks for micromechanical fracture behavior in metallic alloys and composites. <em>CHiMaD Phase Field Workshop XIX</em>, Northwestern University, Evanston, November 2025.</li>
+        
         <li>S.Ghosh<sup class="joint-marker" aria-describedby="joint-note">†</sup>, <strong>P.K.Arunachala</strong><sup class="joint-marker" aria-describedby="joint-note">†</sup>. Coupled phase field-crystal plasticity FEM framework for fatigue crack propagation in polycrystalline materials. <em>Extraordinary Materials for Extreme Conditions (ONR) Annual Review</em>, Duke University, Durham, August 2025.</li>
 
-        <li><strong>P.K.Arunachala</strong><sup class="joint-marker" aria-describedby="joint-note">†</sup>, S.Ghosh. Fatigue crack growth with CPFEM and phase field modeling  in additively manufactured Ti-6Al-4V and 718 alloys. <em>Institute for Model-Based Qualification & Certification of Additive Manufacturing (NASA STRI) Annual Review</em>, Johns Hopkins University, Baltimore, August 2025.</li>
+        <li><strong>P.K.Arunachala</strong><sup class="joint-marker" aria-describedby="joint-note">†</sup>, S.Ghosh. Fatigue crack growth with CPFEM and phase field modeling in additively manufactured Ti-6Al-4V and 718 alloys. <em>Institute for Model-Based Qualification & Certification of Additive Manufacturing (NASA STRI) Annual Review</em>, Johns Hopkins University, Baltimore, August 2025.</li>
 
         <li><strong>P.K.Arunachala</strong><sup class="joint-marker" aria-describedby="joint-note">†</sup>, C.Linder. A multiscale phase field formulation for capturing fracture behavior of rubber-like materials. <em>Robert J. Melosh Medal Competition</em>, Duke University, Durham, October 2024.</li>
 
