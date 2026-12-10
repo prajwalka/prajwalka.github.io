@@ -11,13 +11,13 @@ permalink: /research/phd/fracPropNC/
   <figcaption class="rd-figcap"> Figure references: Russ et al. (2020), Mang et al. (2021), Soft Robotics, sciencetime.com, qsdirectory.com  </figcaption>
   </figure> 
 
-  <div class="rd-content"> <p> Rubber-like materials find widespread applications in areas like stretchable electronics, self-actuators, implantable sensors, and many engineering fields. This is primarily due to their desirable attributes, such as high stretchability, high toughness, low modulus, and low cost. Consequently, accurately modeling their fracture behavior becomes crucial for comprehending and designing them resiliently against failures. However, the challenges posed by their multiscale nature, microscale anisotropy in polymer network response, and incompressible behavior make precise modeling of their fracture behavior a formidable task. Motivated by these insights, this study focused on developing a multiscale model coupled with the phase field approach to model crack propagation in general non-crystallizing rubbers. </p>
+  <div class="rd-content"> <p> Rubber-like materials find widespread applications in areas like stretchable electronics, self-actuators, implantable sensors, and many engineering fields. This is primarily due to their desirable attributes, such as high stretchability, high toughness, low modulus, and low cost. Consequently, accurately modeling their fracture behavior becomes crucial for comprehending and designing them to be resilient against failures. However, the challenges posed by their multiscale nature, microscale anisotropy in polymer network response, and incompressible behavior make precise modeling of their fracture behavior a formidable task. Motivated by these insights, this study focused on developing a multiscale model coupled with the phase field approach to model crack propagation in general non-crystallizing rubbers. </p>
 
   <h3>References</h3>
   <ul class="rd-refs">
     <li><a href="https://www.sciencedirect.com/science/article/pii/S0045782523001056" target="_blank">P.K.Arunachala, S.Abrari Vajari, M.Neuner & C.Linder, <em>Computer Methods in Applied Mechanics and Engineering</em> 410, 115982 (2023)</a></li>
     <li><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/nme.7488" target="_blank">P.K.Arunachala, S.Abrari Vajari, M.Neuner, J.S.Sim, R.Zhao & C.Linder, <em>International Journal for Numerical Methods in Engineering</em> 125(13), e7488 (2024)</a></li>
-    <li>P.K.Arunachala, S.Abrari Vajari & C.Linder, <em>International Journal for Numerical Methods in Engineering [Submitted]</em></li> 
+    <li><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/nme.70345" target="_blank">P.K.Arunachala, S.Abrari Vajari & C.Linder, <em>International Journal for Numerical Methods in Engineering</em> 127(11), e70345 (2026)</a></li> 
   </ul>
 
   <h3>Highlights</h3>

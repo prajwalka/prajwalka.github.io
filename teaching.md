@@ -30,7 +30,7 @@ permalink: /teaching/
     <span class="course-code">EN 560.730.01</span> 
     <h3 class="course-title">Finite Element Methods</h3> 
     <div class="university university-subtitle"><em>Johns Hopkins University</em></div>
-    <time class="course-term" datetime="2024-09">Autumn 2025</time>
+    <time class="course-term" datetime="2024-09">Autumn 2025, 2026</time>
     <ul class="course-points"> 
       <li>Graduate-level course</li> 
       <li>Lectures on direct and iterative solvers </li> 
